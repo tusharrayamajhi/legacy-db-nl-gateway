@@ -1,6 +1,7 @@
 # Legacy Undocumented Database Natural-Language Gateway
 
 > Role: Forward Deployed AI Engineer (FDE) · Project 2
+> Build order: 2 of 40 · Status: not started
 
 ## Goal
 Spin up a deliberately messy legacy SQL database (cryptic column names, missing foreign keys), expose read-only and approval-gated write tools via MCP, and build a schema-discovery LangGraph agent over it.
